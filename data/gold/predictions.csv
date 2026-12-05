@@ -1,10 +1,10 @@
 row_id,city,issue_date,target_date,horizon,pred,lo80,hi80,lo90,hi90,predicted_risk_level,upper90_risk_level,clim_target,issued_from_row_id
-pred-jacobabad-20261205-h1,jacobabad,2026-12-04,2026-12-05,1,26.08,24.47,27.68,23.82,28.33,Low,Caution,26.07,jacobabad-20261204
-pred-karachi-20261205-h1,karachi,2026-12-04,2026-12-05,1,27.48,25.97,29.0,25.32,29.64,Caution,Caution,27.34,karachi-20261204
-pred-lahore-20261205-h1,lahore,2026-12-04,2026-12-05,1,19.4,17.4,21.39,16.17,22.63,Low,Low,22.58,lahore-20261204
-pred-jacobabad-20261206-h2,jacobabad,2026-12-04,2026-12-06,2,25.96,23.73,28.19,22.85,29.07,Low,Caution,25.94,jacobabad-20261204
-pred-karachi-20261206-h2,karachi,2026-12-04,2026-12-06,2,27.57,25.61,29.53,24.77,30.37,Caution,Caution,27.26,karachi-20261204
-pred-lahore-20261206-h2,lahore,2026-12-04,2026-12-06,2,19.93,17.07,22.78,16.14,23.71,Low,Low,22.4,lahore-20261204
-pred-jacobabad-20261207-h3,jacobabad,2026-12-04,2026-12-07,3,25.71,23.15,28.27,21.78,29.64,Low,Caution,25.75,jacobabad-20261204
-pred-karachi-20261207-h3,karachi,2026-12-04,2026-12-07,3,27.36,25.22,29.49,24.34,30.37,Caution,Caution,27.14,karachi-20261204
-pred-lahore-20261207-h3,lahore,2026-12-04,2026-12-07,3,20.1,16.85,23.35,15.87,24.33,Low,Low,22.15,lahore-20261204
+pred-jacobabad-20261206-h1,jacobabad,2026-12-05,2026-12-06,1,26.02,24.41,27.62,23.76,28.27,Low,Caution,25.94,jacobabad-20261205
+pred-karachi-20261206-h1,karachi,2026-12-05,2026-12-06,1,30.51,28.99,32.02,28.35,32.67,Caution,Extreme Caution,27.26,karachi-20261205
+pred-lahore-20261206-h1,lahore,2026-12-05,2026-12-06,1,19.14,17.14,21.13,15.91,22.37,Low,Low,22.4,lahore-20261205
+pred-jacobabad-20261207-h2,jacobabad,2026-12-05,2026-12-07,2,25.78,23.56,28.01,22.67,28.89,Low,Caution,25.75,jacobabad-20261205
+pred-karachi-20261207-h2,karachi,2026-12-05,2026-12-07,2,29.79,27.83,31.75,26.99,32.59,Caution,Extreme Caution,27.14,karachi-20261205
+pred-lahore-20261207-h2,lahore,2026-12-05,2026-12-07,2,19.52,16.67,22.38,15.74,23.31,Low,Low,22.15,lahore-20261205
+pred-jacobabad-20261208-h3,jacobabad,2026-12-05,2026-12-08,3,25.56,23.0,28.12,21.63,29.49,Low,Caution,25.58,jacobabad-20261205
+pred-karachi-20261208-h3,karachi,2026-12-05,2026-12-08,3,28.76,26.62,30.9,25.75,31.77,Caution,Caution,26.97,karachi-20261205
+pred-lahore-20261208-h3,lahore,2026-12-05,2026-12-08,3,19.78,16.52,23.03,15.55,24.0,Low,Low,22.01,lahore-20261205
