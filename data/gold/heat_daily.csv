@@ -1893,7 +1893,8 @@ jacobabad-20261204,jacobabad,2026-12-04,26.1,14.3,19.73,53.38,33.0,9.39,1.41,26.
 jacobabad-20261205,jacobabad,2026-12-05,26.0,15.3,19.76,56.54,38.0,10.48,1.94,26.0,19.76,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
 jacobabad-20261206,jacobabad,2026-12-06,26.3,15.0,19.95,60.38,40.0,11.63,1.27,26.3,19.95,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
 jacobabad-20261207,jacobabad,2026-12-07,25.8,14.9,19.82,64.33,43.0,12.42,1.38,25.8,19.82,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
-jacobabad-20261208,jacobabad,2026-12-08,,,17.6,70.75,48.0,12.07,2.23,,,0,12,0,12,open_meteo_recent,0.5,False,Unknown,incomplete
+jacobabad-20261208,jacobabad,2026-12-08,26.3,15.5,20.1,61.75,41.0,12.12,1.83,26.3,20.1,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
+jacobabad-20261209,jacobabad,2026-12-09,,,17.8,69.0,69.0,12.1,2.03,,,0,1,0,1,open_meteo_recent,0.04,False,Unknown,incomplete
 karachi-20211001,karachi,2021-10-01,,,27.18,86.37,83.0,24.68,9.79,,,0,19,0,19,open_meteo_archive,0.79,False,Unknown,incomplete
 karachi-20211002,karachi,2021-10-02,28.5,26.2,27.42,87.67,82.0,25.2,5.29,34.22,31.03,0,24,0,24,open_meteo_archive,1.0,True,Extreme Caution,ok
 karachi-20211003,karachi,2021-10-03,29.5,26.6,27.87,86.67,76.0,25.4,4.61,35.43,32.65,0,24,0,24,open_meteo_archive,1.0,True,Extreme Caution,ok
@@ -3744,8 +3745,8 @@ karachi-20261021,karachi,2026-10-21,,,,,,,,,,0,0,0,24,,0.0,False,Unknown,incompl
 karachi-20261022,karachi,2026-10-22,,,,,,,,,,0,0,0,24,,0.0,False,Unknown,incomplete
 karachi-20261023,karachi,2026-10-23,,,,,,,,,,0,0,0,24,,0.0,False,Unknown,incomplete
 karachi-20261024,karachi,2026-10-24,,,,,,,,,,0,0,0,24,,0.0,False,Unknown,incomplete
-karachi-20261025,karachi,2026-10-25,,,28.55,59.84,35.0,18.97,1.75,,,0,19,0,24,open_meteo_recent,0.79,False,Unknown,incomplete
-karachi-20261026,karachi,2026-10-26,35.6,22.7,28.58,46.92,17.0,14.45,2.07,33.95,28.18,0,24,0,24,open_meteo_recent,1.0,True,Extreme Caution,ok
+karachi-20261025,karachi,2026-10-25,,,,,,,,,,0,0,0,24,,0.0,False,Unknown,incomplete
+karachi-20261026,karachi,2026-10-26,,,29.81,37.95,17.0,12.89,2.13,,,0,19,0,24,open_meteo_recent,0.79,False,Unknown,incomplete
 karachi-20261027,karachi,2026-10-27,36.3,24.1,30.02,32.42,15.0,10.51,2.1,34.12,29.04,0,24,0,24,open_meteo_recent,1.0,True,Extreme Caution,ok
 karachi-20261028,karachi,2026-10-28,36.3,24.8,29.95,32.29,14.0,10.66,2.31,33.79,29.24,0,24,0,24,open_meteo_recent,1.0,True,Extreme Caution,ok
 karachi-20261029,karachi,2026-10-29,34.6,24.6,29.16,34.12,18.0,11.13,2.5,33.19,28.51,0,24,0,24,open_meteo_recent,1.0,True,Extreme Caution,ok
@@ -3788,7 +3789,8 @@ karachi-20261204,karachi,2026-12-04,27.3,18.1,22.5,44.46,29.0,9.5,1.99,26.61,22.
 karachi-20261205,karachi,2026-12-05,28.9,21.2,24.71,70.96,56.0,18.96,2.03,30.4,25.17,0,24,0,24,open_meteo_recent,1.0,True,Caution,ok
 karachi-20261206,karachi,2026-12-06,29.4,22.3,25.69,75.5,50.0,20.69,2.28,30.76,26.13,0,24,0,24,open_meteo_recent,1.0,True,Caution,ok
 karachi-20261207,karachi,2026-12-07,27.3,19.2,23.24,77.17,52.0,18.66,1.83,27.85,23.32,0,24,0,24,open_meteo_recent,1.0,True,Caution,ok
-karachi-20261208,karachi,2026-12-08,,,22.33,83.08,58.0,19.21,1.27,,,0,12,0,12,open_meteo_recent,0.5,False,Unknown,incomplete
+karachi-20261208,karachi,2026-12-08,27.3,20.5,23.73,75.33,58.0,18.88,1.67,28.31,23.89,0,24,0,24,open_meteo_recent,1.0,True,Caution,ok
+karachi-20261209,karachi,2026-12-09,,,21.8,85.0,85.0,19.3,0.92,,,0,1,0,1,open_meteo_recent,0.04,False,Unknown,incomplete
 lahore-20211001,lahore,2021-10-01,,,29.85,74.05,57.0,24.49,1.43,,,2,19,0,19,open_meteo_archive,0.79,False,Unknown,incomplete
 lahore-20211002,lahore,2021-10-02,32.9,24.8,28.57,77.5,57.0,24.0,1.52,38.24,31.83,0,24,0,24,open_meteo_archive,1.0,True,Extreme Caution,ok
 lahore-20211003,lahore,2021-10-03,34.2,25.4,29.36,74.29,50.0,23.95,1.61,42.08,33.02,1,24,0,24,open_meteo_archive,1.0,True,Danger,ok
@@ -5683,4 +5685,5 @@ lahore-20261204,lahore,2026-12-04,17.7,12.1,15.03,88.04,77.0,13.03,0.74,17.7,15.
 lahore-20261205,lahore,2026-12-05,17.5,13.9,15.42,90.33,83.0,13.82,1.45,17.5,15.42,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
 lahore-20261206,lahore,2026-12-06,19.8,11.8,15.24,79.71,61.0,11.55,1.72,19.8,15.24,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
 lahore-20261207,lahore,2026-12-07,19.3,10.0,14.41,72.46,49.0,9.25,1.43,19.3,14.41,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
-lahore-20261208,lahore,2026-12-08,,,11.89,79.33,62.0,8.37,1.2,,,0,12,0,12,open_meteo_recent,0.5,False,Unknown,incomplete
+lahore-20261208,lahore,2026-12-08,19.3,9.8,14.44,70.25,51.0,8.84,1.14,19.3,14.44,0,24,0,24,open_meteo_recent,1.0,True,Low,ok
+lahore-20261209,lahore,2026-12-09,,,12.7,76.0,76.0,8.5,0.92,,,0,1,0,1,open_meteo_recent,0.04,False,Unknown,incomplete
