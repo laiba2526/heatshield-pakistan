@@ -1,10 +1,10 @@
 row_id,city,issue_date,target_date,horizon,pred,lo80,hi80,lo90,hi90,predicted_risk_level,upper90_risk_level,clim_target,issued_from_row_id
-pred-jacobabad-20261219-h1,jacobabad,2026-12-18,2026-12-19,1,22.92,21.31,24.52,20.66,25.17,Low,Low,23.88,jacobabad-20261218
-pred-karachi-20261219-h1,karachi,2026-12-18,2026-12-19,1,26.43,24.91,27.94,24.27,28.59,Low,Caution,25.81,karachi-20261218
-pred-lahore-20261219-h1,lahore,2026-12-18,2026-12-19,1,17.46,15.47,19.46,14.23,20.69,Low,Low,19.4,lahore-20261218
-pred-jacobabad-20261220-h2,jacobabad,2026-12-18,2026-12-20,2,23.0,20.77,25.23,19.89,26.11,Low,Low,23.71,jacobabad-20261218
+pred-jacobabad-20261219-h1,jacobabad,2026-12-18,2026-12-19,1,22.92,21.31,24.53,20.66,25.18,Low,Low,23.88,jacobabad-20261218
+pred-karachi-20261219-h1,karachi,2026-12-18,2026-12-19,1,26.43,24.92,27.95,24.27,28.59,Low,Caution,25.81,karachi-20261218
+pred-lahore-20261219-h1,lahore,2026-12-18,2026-12-19,1,17.47,15.47,19.46,14.24,20.7,Low,Low,19.4,lahore-20261218
+pred-jacobabad-20261220-h2,jacobabad,2026-12-18,2026-12-20,2,23.0,20.78,25.23,19.89,26.11,Low,Low,23.71,jacobabad-20261218
 pred-karachi-20261220-h2,karachi,2026-12-18,2026-12-20,2,26.44,24.48,28.4,23.64,29.24,Low,Caution,25.75,karachi-20261218
-pred-lahore-20261220-h2,lahore,2026-12-18,2026-12-20,2,17.66,14.81,20.52,13.88,21.45,Low,Low,19.21,lahore-20261218
+pred-lahore-20261220-h2,lahore,2026-12-18,2026-12-20,2,17.67,14.81,20.52,13.88,21.45,Low,Low,19.21,lahore-20261218
 pred-jacobabad-20261221-h3,jacobabad,2026-12-18,2026-12-21,3,22.99,20.43,25.55,19.06,26.92,Low,Caution,23.53,jacobabad-20261218
-pred-karachi-20261221-h3,karachi,2026-12-18,2026-12-21,3,26.12,23.98,28.26,23.11,29.14,Low,Caution,25.6,karachi-20261218
-pred-lahore-20261221-h3,lahore,2026-12-18,2026-12-21,3,17.68,14.42,20.93,13.45,21.9,Low,Low,19.02,lahore-20261218
+pred-karachi-20261221-h3,karachi,2026-12-18,2026-12-21,3,26.13,23.99,28.26,23.11,29.14,Low,Caution,25.6,karachi-20261218
+pred-lahore-20261221-h3,lahore,2026-12-18,2026-12-21,3,17.68,14.43,20.93,13.45,21.91,Low,Low,19.02,lahore-20261218
