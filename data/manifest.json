@@ -6800,5 +6800,38 @@
     "downloaded_at_utc": "20261220T222351Z",
     "file": "data/bronze/open_meteo/forecast_jacobabad_20261220T222351Z.json",
     "sha256": "69fcf65f75a9fea1983c8320210afd765b41a491ca8fe30255acae748add88dc"
+  },
+  {
+    "source": "Open-Meteo",
+    "publisher": "Open-Meteo.com",
+    "kind": "forecast",
+    "city": "karachi",
+    "licence": "CC BY 4.0 - Open-Meteo.com (https://open-meteo.com/en/license); free API for non-commercial use per https://open-meteo.com/en/terms",
+    "request_url": "https://api.open-meteo.com/v1/forecast?latitude=24.8607&longitude=67.0011&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwind_speed_10m&timezone=UTC&past_days=14&forecast_days=4",
+    "downloaded_at_utc": "20261221T020411Z",
+    "file": "data/bronze/open_meteo/forecast_karachi_20261221T020411Z.json",
+    "sha256": "2d267ffd6d435e51fd345019911bdcb7b5f0f5d182f1288ff3d17794fe868ffa"
+  },
+  {
+    "source": "Open-Meteo",
+    "publisher": "Open-Meteo.com",
+    "kind": "forecast",
+    "city": "lahore",
+    "licence": "CC BY 4.0 - Open-Meteo.com (https://open-meteo.com/en/license); free API for non-commercial use per https://open-meteo.com/en/terms",
+    "request_url": "https://api.open-meteo.com/v1/forecast?latitude=31.5497&longitude=74.3436&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwind_speed_10m&timezone=UTC&past_days=14&forecast_days=4",
+    "downloaded_at_utc": "20261221T020411Z",
+    "file": "data/bronze/open_meteo/forecast_lahore_20261221T020411Z.json",
+    "sha256": "2cb9540e767b287f100752729a75b26b9423bc97795ac0fd4e8c1a1126b64221"
+  },
+  {
+    "source": "Open-Meteo",
+    "publisher": "Open-Meteo.com",
+    "kind": "forecast",
+    "city": "jacobabad",
+    "licence": "CC BY 4.0 - Open-Meteo.com (https://open-meteo.com/en/license); free API for non-commercial use per https://open-meteo.com/en/terms",
+    "request_url": "https://api.open-meteo.com/v1/forecast?latitude=28.2769&longitude=68.4514&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Cwind_speed_10m&timezone=UTC&past_days=14&forecast_days=4",
+    "downloaded_at_utc": "20261221T020411Z",
+    "file": "data/bronze/open_meteo/forecast_jacobabad_20261221T020411Z.json",
+    "sha256": "3c8e4f9880bbe1e2a5c9978727b621477ed4642114f4e45a325ea1b25e68dc63"
   }
 ]
