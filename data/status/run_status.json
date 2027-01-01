@@ -1,55 +1,55 @@
 {
-  "last_run_id": "20261231T184543Z",
-  "last_run_utc": "2026-12-31T18:45:46Z",
+  "last_run_id": "20270101T003459Z",
+  "last_run_utc": "2027-01-01T00:35:02Z",
   "last_run_status": "success",
   "last_run_error": null,
   "last_run_mode": "update",
   "gate1_passed": true,
   "gate2_passed": true,
-  "serving_run_id": "20261231T184543Z",
-  "last_success_run_id": "20261231T184543Z",
-  "last_success_utc": "2026-12-31T18:45:46Z",
+  "serving_run_id": "20270101T003459Z",
+  "last_success_run_id": "20270101T003459Z",
+  "last_success_utc": "2027-01-01T00:35:02Z",
   "freshness": {
     "karachi": {
-      "last_observation_utc": "2026-12-31T17:00:00Z",
-      "observation_age_hours": 1.8,
-      "forecast_issued_utc": "2026-12-31T18:45:43Z",
+      "last_observation_utc": "2026-12-31T23:00:00Z",
+      "observation_age_hours": 1.6,
+      "forecast_issued_utc": "2027-01-01T00:34:59Z",
       "forecast_age_hours": 0.0,
       "observations_stale": false,
       "forecast_stale": false
     },
     "lahore": {
-      "last_observation_utc": "2026-12-31T17:00:00Z",
-      "observation_age_hours": 1.8,
-      "forecast_issued_utc": "2026-12-31T18:45:44Z",
+      "last_observation_utc": "2026-12-31T23:00:00Z",
+      "observation_age_hours": 1.6,
+      "forecast_issued_utc": "2027-01-01T00:34:59Z",
       "forecast_age_hours": 0.0,
       "observations_stale": false,
       "forecast_stale": false
     },
     "jacobabad": {
-      "last_observation_utc": "2026-12-31T17:00:00Z",
-      "observation_age_hours": 1.8,
-      "forecast_issued_utc": "2026-12-31T18:45:44Z",
+      "last_observation_utc": "2026-12-31T23:00:00Z",
+      "observation_age_hours": 1.6,
+      "forecast_issued_utc": "2027-01-01T00:34:59Z",
       "forecast_age_hours": 0.0,
       "observations_stale": false,
       "forecast_stale": false
     }
   },
   "trusted_snapshot": {
-    "run_id": "20261231T184543Z",
-    "gold_rows": 5754,
+    "run_id": "20270101T003459Z",
+    "gold_rows": 5757,
     "last_observation_utc": {
-      "karachi": "2026-12-31T17:00:00Z",
-      "lahore": "2026-12-31T17:00:00Z",
-      "jacobabad": "2026-12-31T17:00:00Z"
+      "karachi": "2026-12-31T23:00:00Z",
+      "lahore": "2026-12-31T23:00:00Z",
+      "jacobabad": "2026-12-31T23:00:00Z"
     }
   },
   "last_fetch": {
-    "utc": "2026-12-31T18:45:46Z",
+    "utc": "2027-01-01T00:35:02Z",
     "fetched": [
-      "forecast_karachi_20261231T184543Z.json",
-      "forecast_lahore_20261231T184544Z.json",
-      "forecast_jacobabad_20261231T184544Z.json"
+      "forecast_karachi_20270101T003459Z.json",
+      "forecast_lahore_20270101T003459Z.json",
+      "forecast_jacobabad_20270101T003459Z.json"
     ],
     "failed": []
   }
