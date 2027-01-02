@@ -1,10 +1,10 @@
 row_id,city,issue_date,target_date,horizon,pred,lo80,hi80,lo90,hi90,predicted_risk_level,upper90_risk_level,clim_target,issued_from_row_id
 pred-jacobabad-20270102-h1,jacobabad,2027-01-01,2027-01-02,1,22.03,20.42,23.63,19.77,24.28,Low,Low,21.27,jacobabad-20270101
 pred-karachi-20270102-h1,karachi,2027-01-01,2027-01-02,1,24.96,23.45,26.48,22.8,27.12,Low,Caution,24.28,karachi-20270101
-pred-lahore-20270102-h1,lahore,2027-01-01,2027-01-02,1,17.15,15.16,19.15,13.92,20.38,Low,Low,16.21,lahore-20270101
+pred-lahore-20270102-h1,lahore,2027-01-01,2027-01-02,1,17.15,15.15,19.14,13.92,20.38,Low,Low,16.21,lahore-20270101
 pred-jacobabad-20270103-h2,jacobabad,2027-01-01,2027-01-03,2,21.73,19.5,23.96,18.62,24.84,Low,Low,21.13,jacobabad-20270101
 pred-karachi-20270103-h2,karachi,2027-01-01,2027-01-03,2,24.67,22.71,26.63,21.87,27.47,Low,Caution,24.09,karachi-20270101
-pred-lahore-20270103-h2,lahore,2027-01-01,2027-01-03,2,16.77,13.91,19.63,12.98,20.56,Low,Low,16.02,lahore-20270101
+pred-lahore-20270103-h2,lahore,2027-01-01,2027-01-03,2,16.76,13.91,19.62,12.98,20.55,Low,Low,16.02,lahore-20270101
 pred-jacobabad-20270104-h3,jacobabad,2027-01-01,2027-01-04,3,21.38,18.82,23.94,17.45,25.31,Low,Low,21.03,jacobabad-20270101
 pred-karachi-20270104-h3,karachi,2027-01-01,2027-01-04,3,24.37,22.23,26.51,21.36,27.38,Low,Caution,23.98,karachi-20270101
-pred-lahore-20270104-h3,lahore,2027-01-01,2027-01-04,3,16.2,12.95,19.45,11.97,20.43,Low,Low,15.76,lahore-20270101
+pred-lahore-20270104-h3,lahore,2027-01-01,2027-01-04,3,16.19,12.94,19.45,11.96,20.42,Low,Low,15.76,lahore-20270101
